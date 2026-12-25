@@ -15,8 +15,7 @@ product nobody hears about doesn't matter.
 | --- | --- | --- |
 | **[Pulse](https://github.com/Xer0z-gh/Pulse)** | Music discovery over internet radio. Profiles each station by what it actually plays, not the tags it claims. | **418,009 plays** logged across 27,994 stations · 167 tests |
 | **[Vesper](https://github.com/Xer0z-gh/Vesper)** | A 13-module sound design plugin in one window: saturation, match EQ, shimmer reverb. VST3 and standalone. | 191 checks, up to 192 kHz · pluginval strictness 8 in CI |
-| **[Coupon Hunter](https://github.com/Xer0z-gh/Coupon-Hunter)** | Browser extension that tries each coupon code at checkout and keeps the one that drops the total most. Never presses Pay. | 25 tests, 16 of them check it never clicks Pay |
-| **[Launch Deck](https://github.com/Xer0z-gh/Launch-Deck)** | Works out how to start any project on the PC, then runs, watches and stops it. | Names every project that can't start, and why, before launching anything |
+| **[Coupon Hunter](https://github.com/Xer0z-gh/Coupon-Hunter)** | Browser extension that tries each coupon code at checkout and keeps the one that drops the total most. Never presses Pay. | 25 tests, one of them pins 16 Pay-button labels it must never press |
 
 <sub>Test counts are from each project's last recorded run (2026-09-18) and can be re-run from its source.</sub>
 
